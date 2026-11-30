@@ -1,0 +1,9 @@
+00_raw/
+02_meta/
+03_results/
+__pycache__/
+*.pyc
+.DS_Store
+.Rhistory
+*.h5
+*.tar

@@ -1,0 +1,24 @@
+{
+ "IFN": {
+  "n_genes": 50,
+  "n_used": 45,
+  "mean_control": -0.855864496501002,
+  "mean_tnf": 0.8558644965010022,
+  "delta": 1.711728993002004,
+  "auc": 1.0,
+  "welch_p": 0.0011948243748842694,
+  "direction_concordance": 1.0,
+  "n_compared": 45
+ },
+ "TNF": {
+  "n_genes": 50,
+  "n_used": 48,
+  "mean_control": -0.8945801525356444,
+  "mean_tnf": 0.8945801525356442,
+  "delta": 1.7891603050712885,
+  "auc": 1.0,
+  "welch_p": 0.0009453778809483369,
+  "direction_concordance": 1.0,
+  "n_compared": 48
+ }
+}

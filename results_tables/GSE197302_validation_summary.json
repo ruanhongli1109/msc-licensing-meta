@@ -1,0 +1,24 @@
+{
+ "IFN": {
+  "n_genes": 50,
+  "n_used": 50,
+  "mean_vehicle": -0.8007655108698349,
+  "mean_ifn": 0.8813988277276397,
+  "delta": 1.6821643385974747,
+  "auc": 1.0,
+  "welch_p": 0.002120293025503166,
+  "direction_concordance": 1.0,
+  "n_compared": 50
+ },
+ "TNF": {
+  "n_genes": 50,
+  "n_used": 49,
+  "mean_vehicle": -0.41647856992184323,
+  "mean_ifn": 0.4534840162528527,
+  "delta": 0.8699625861746959,
+  "auc": 1.0,
+  "welch_p": 0.05438825561431022,
+  "direction_concordance": 0.8571428571428571,
+  "n_compared": 49
+ }
+}

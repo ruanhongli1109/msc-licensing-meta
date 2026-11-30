@@ -1,0 +1,32 @@
+{
+ "IFN": {
+  "n_genes": 50,
+  "n_used": 50,
+  "n_pairs": 24,
+  "mean_ctrl": -0.861263170879807,
+  "mean_treated": 0.8612631708798064,
+  "delta": 1.7225263417596135,
+  "paired_t": 33.67854135429875,
+  "paired_p": 4.475559521639273e-21,
+  "auc": 1.0,
+  "spearman": 0.24216086434573827,
+  "spearman_p": 0.09019923155101411,
+  "direction_concordance": 1.0,
+  "n_compared": 50
+ },
+ "TNF": {
+  "n_genes": 50,
+  "n_used": 50,
+  "n_pairs": 24,
+  "mean_ctrl": -0.45709856002040633,
+  "mean_treated": 0.45709856002040644,
+  "delta": 0.9141971200408127,
+  "paired_t": 16.561226982280942,
+  "paired_p": 2.824612137516853e-14,
+  "auc": 0.935763888888889,
+  "spearman": 0.2167106842737095,
+  "spearman_p": 0.1306240316511706,
+  "direction_concordance": 0.9,
+  "n_compared": 50
+ }
+}
